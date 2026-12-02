@@ -38,6 +38,7 @@ type Page struct {
 
 type Adress struct {
 	Street string
+	City   string
 }
 
 func HTMLTemplateDataStruct(w http.ResponseWriter, r *http.Request) {

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta charset='UTF-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+    <title>{{.Title}}</title>
+</head>
+<body>
+{{/* This template displays a person's name and address. If the address is not available, it shows a message indicating that. */}}
+    <h1>{{.Name}}</h1>
+    {{with .Address}}
+        <p>Street: {{.Street}}</p>
+        <p>City: {{.City}}</p>
+    {{else}}
+        <p>No address available.</p>
+    {{end}}
+</body>
+</html>
